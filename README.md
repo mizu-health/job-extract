@@ -8,6 +8,10 @@ API. The Go crawler in the `api` repository pipes listings through this binary
 and decides for itself what to do with the result. Swapping the model out means
 replacing this binary, not touching the pipeline.
 
+Production moved to a hosted model in December 2026.
+[Why I moved from an on-device model to a cloud model](docs/on-device-vs-cloud.md)
+has the reasons and an accuracy comparison.
+
 ## Requirements
 
 macOS 26+ with Apple Intelligence enabled. Plain SwiftPM — no Xcode project.
@@ -23,7 +27,7 @@ swift test
 | Command | Purpose |
 |---|---|
 | `probe` | Report model availability and run a round-trip. Start here if anything misbehaves. |
-| `enrich` | Batch field extraction: call, schedule, benefits, duties, specialties. Production path. |
+| `enrich` | Batch field extraction: call, schedule, benefits, duties, specialties. |
 
 ## The enrich contract
 
